@@ -69,6 +69,7 @@ REGION_MAP = {
     "kolkata":    ("KOLK",   "kolkata",    "22.573", "88.364", "tun"),
     "pune":       ("PUNE",   "pune",       "18.520", "73.856", "te2"),
     "kochi":      ("KOCH",   "kochi",      "9.932",  "76.267", "t9z"),
+    "kanpur":     ("KANP",   "kanpur",     "26.449", "80.331", "tu9"),
 }
 
 
@@ -174,6 +175,7 @@ def fetch_bms(event_code, date_code, region_code, region_slug,
         if resp.status_code == 200:
             return resp.json()
         print(f"  HTTP {resp.status_code}")
+        print(f"  Server: {resp.headers.get('server')}  Body: {resp.text[:300]}")
     except requests.RequestException as e:
         print(f"  Request failed: {e}")
     return None
