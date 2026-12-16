@@ -1,1 +1,125 @@
-
+{
+  "shows": {
+    "RMIK|20905|20261217|SILVER": {
+      "venue": "Rave Moti Cinemas: Kanpur",
+      "time": "08:20 PM",
+      "date": "20261217",
+      "cat": "SILVER",
+      "price": "350.00",
+      "status": "3"
+    },
+    "RMIK|20905|20261217|GOLD": {
+      "venue": "Rave Moti Cinemas: Kanpur",
+      "time": "08:20 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "390.00",
+      "status": "3"
+    },
+    "RMIK|20905|20261217|PLATINUM": {
+      "venue": "Rave Moti Cinemas: Kanpur",
+      "time": "08:20 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "420.00",
+      "status": "3"
+    },
+    "RMIK|20905|20261217|EBONY": {
+      "venue": "Rave Moti Cinemas: Kanpur",
+      "time": "08:20 PM",
+      "date": "20261217",
+      "cat": "EBONY",
+      "price": "1120.00",
+      "status": "0"
+    },
+    "RAVE|13674|20261217|BRONZE": {
+      "venue": "Rave 3 AV Cinemas: Kanpur",
+      "time": "06:15 PM",
+      "date": "20261217",
+      "cat": "BRONZE",
+      "price": "350.00",
+      "status": "3"
+    },
+    "RAVE|13674|20261217|SILVER": {
+      "venue": "Rave 3 AV Cinemas: Kanpur",
+      "time": "06:15 PM",
+      "date": "20261217",
+      "cat": "SILVER",
+      "price": "390.00",
+      "status": "2"
+    },
+    "RAVE|13674|20261217|GOLD": {
+      "venue": "Rave 3 AV Cinemas: Kanpur",
+      "time": "06:15 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "710.00",
+      "status": "0"
+    },
+    "RAVE|13674|20261217|EBONY": {
+      "venue": "Rave 3 AV Cinemas: Kanpur",
+      "time": "06:15 PM",
+      "date": "20261217",
+      "cat": "EBONY",
+      "price": "1080.00",
+      "status": "1"
+    },
+    "NYCH|20640|20261217|RECLINER": {
+      "venue": "Devgn CineX: Heer Palace, Kanpur",
+      "time": "01:30 PM",
+      "date": "20261217",
+      "cat": "RECLINER",
+      "price": "950.00",
+      "status": "1"
+    },
+    "NYCH|20640|20261217|PRIME": {
+      "venue": "Devgn CineX: Heer Palace, Kanpur",
+      "time": "01:30 PM",
+      "date": "20261217",
+      "cat": "PRIME",
+      "price": "490.00",
+      "status": "2"
+    },
+    "MCRL|21405|20261217|SILVER": {
+      "venue": "Movietime Cinemas: Ratan Elegance, Kanpur",
+      "time": "07:00 PM",
+      "date": "20261217",
+      "cat": "SILVER",
+      "price": "200.00",
+      "status": "3"
+    },
+    "MCRL|21405|20261217|GOLD": {
+      "venue": "Movietime Cinemas: Ratan Elegance, Kanpur",
+      "time": "07:00 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "240.00",
+      "status": "3"
+    },
+    "MCRL|21405|20261217|EXTRA LEGSPACE": {
+      "venue": "Movietime Cinemas: Ratan Elegance, Kanpur",
+      "time": "07:00 PM",
+      "date": "20261217",
+      "cat": "EXTRA LEGSPACE",
+      "price": "320.00",
+      "status": "3"
+    },
+    "MCRL|21405|20261217|PLATINUM": {
+      "venue": "Movietime Cinemas: Ratan Elegance, Kanpur",
+      "time": "07:00 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "300.00",
+      "status": "3"
+    }
+  },
+  "dates": {
+    "20261217": "BOOKABLE",
+    "20261218": "AVAILABLE",
+    "20261219": "AVAILABLE",
+    "20261220": "AVAILABLE",
+    "20261221": "NOT_OPEN",
+    "20261222": "NOT_OPEN",
+    "20261223": "NOT_OPEN"
+  }
+}
